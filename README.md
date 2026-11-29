@@ -1,1 +1,1 @@
-# SAT-Calculatir
+# SAT-Calculator
